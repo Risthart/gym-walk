@@ -1,34 +1,34 @@
 {
  "materials": {
-  "Abash.001": {
+  "Abash dark": {
    "kind": "tri",
    "color": [
     0.9063,
     0.9063,
     0.9063
    ],
-   "rough": 0.55,
+   "rough": 0.6,
    "metal": 0.0,
    "transmission": 0.0,
    "tex": "oak_veneer_01_diff",
    "size": 1.0,
    "tint": [
-    0.8235,
-    0.6275,
-    0.4157
+    0.4157,
+    0.3137,
+    0.251
    ],
-   "tintFac": 0.5,
+   "tintFac": 0.8,
    "tintMode": "mul",
-   "bright": 1.15,
+   "bright": 0.8,
    "joints": [
     6.0,
     0.095,
     0.006
    ],
    "jointColor": [
-    0.2275,
-    0.149,
-    0.0863
+    0.102,
+    0.0706,
+    0.0471
    ],
    "floor": false
   },
@@ -43,6 +43,17 @@
    "metal": 0.0,
    "transmission": 0.0
   },
+  "Black matte": {
+   "kind": "plain",
+   "color": [
+    0.0863,
+    0.0863,
+    0.0863
+   ],
+   "rough": 0.55,
+   "metal": 0.0,
+   "transmission": 0.0
+  },
   "Black matte fittings": {
    "kind": "plain",
    "color": [
@@ -52,6 +63,17 @@
    ],
    "rough": 0.45,
    "metal": 0.6,
+   "transmission": 0.0
+  },
+  "Black matte light": {
+   "kind": "plain",
+   "color": [
+    0.1098,
+    0.1098,
+    0.1098
+   ],
+   "rough": 0.55,
+   "metal": 0.0,
    "transmission": 0.0
   },
   "Black steel": {
@@ -98,18 +120,7 @@
    "metal": 1.0,
    "transmission": 0.0
   },
-  "Ceramic": {
-   "kind": "plain",
-   "color": [
-    0.9686,
-    0.9686,
-    0.9608
-   ],
-   "rough": 0.15,
-   "metal": 0.0,
-   "transmission": 0.0
-  },
-  "Concrete ceiling.001": {
+  "Ceiling graphite": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -122,31 +133,31 @@
    "tex": "concrete_wall_006_diff",
    "size": 3.0,
    "tint": [
-    0.4314,
-    0.4078,
-    0.3843
+    0.1725,
+    0.1725,
+    0.1725
    ],
-   "tintFac": 0.8,
+   "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.75
+   "bright": 0.6
   },
-  "Concrete-look top": {
+  "Ceramic": {
    "kind": "plain",
    "color": [
-    0.5608,
-    0.549,
-    0.5294
+    0.9686,
+    0.9686,
+    0.9608
    ],
-   "rough": 0.5,
+   "rough": 0.15,
    "metal": 0.0,
    "transmission": 0.0
   },
-  "Fabric.001": {
+  "Fabric graphite": {
    "kind": "plain",
    "color": [
-    0.2902,
-    0.2784,
-    0.2627
+    0.1647,
+    0.1647,
+    0.1647
    ],
    "rough": 0.9,
    "metal": 0.0,
@@ -174,14 +185,47 @@
    "metal": 0.0,
    "transmission": 1.0
   },
-  "Graphite paint.001": {
+  "Graphite cladding": {
    "kind": "plain",
    "color": [
-    0.1216,
+    0.1647,
+    0.1647,
+    0.1647
+   ],
+   "rough": 0.7,
+   "metal": 0.0,
+   "transmission": 0.0
+  },
+  "Graphite paint.002": {
+   "kind": "plain",
+   "color": [
     0.1176,
-    0.1137
+    0.1176,
+    0.1176
    ],
    "rough": 0.85,
+   "metal": 0.0,
+   "transmission": 0.0
+  },
+  "Grey metal accents": {
+   "kind": "plain",
+   "color": [
+    0.3608,
+    0.3608,
+    0.3608
+   ],
+   "rough": 0.4,
+   "metal": 0.6,
+   "transmission": 0.0
+  },
+  "Grey stone top": {
+   "kind": "plain",
+   "color": [
+    0.2902,
+    0.2902,
+    0.2902
+   ],
+   "rough": 0.45,
    "metal": 0.0,
    "transmission": 0.0
   },
@@ -235,12 +279,12 @@
    "metal": 0.0,
    "transmission": 0.0
   },
-  "LED": {
+  "LED neutral": {
    "kind": "plain",
    "color": [
     1.0,
-    0.8863,
-    0.7451
+    0.9451,
+    0.8863
    ],
    "rough": 0.5,
    "metal": 0.0,
@@ -248,16 +292,16 @@
    "emit": 12.0,
    "emitColor": [
     1.0,
-    0.8863,
-    0.7451
+    0.9451,
+    0.8863
    ]
   },
   "LED soft": {
    "kind": "plain",
    "color": [
     1.0,
-    0.9137,
-    0.7843
+    0.9451,
+    0.8863
    ],
    "rough": 0.5,
    "metal": 0.0,
@@ -265,28 +309,28 @@
    "emit": 3.0,
    "emitColor": [
     1.0,
-    0.9137,
-    0.7843
+    0.9451,
+    0.8863
    ]
   },
-  "LED warm": {
+  "LED.001": {
    "kind": "plain",
    "color": [
     1.0,
-    0.6902,
-    0.4
+    0.9451,
+    0.8863
    ],
    "rough": 0.5,
    "metal": 0.0,
    "transmission": 0.0,
-   "emit": 14.0,
+   "emit": 12.0,
    "emitColor": [
     1.0,
-    0.6902,
-    0.4
+    0.9451,
+    0.8863
    ]
   },
-  "Microcement warm": {
+  "Microcement grey": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -299,13 +343,13 @@
    "tex": "concrete_wall_008_diff",
    "size": 4.0,
    "tint": [
-    0.549,
-    0.5137,
-    0.4745
+    0.4863,
+    0.4863,
+    0.4863
    ],
-   "tintFac": 0.85,
+   "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.8
+   "bright": 0.85
   },
   "Mirror": {
    "kind": "plain",
@@ -369,102 +413,28 @@
     0.0
    ]
   },
-  "Oak cladding": {
+  "Porcelain grey": {
    "kind": "tri",
    "color": [
     0.9063,
     0.9063,
     0.9063
    ],
-   "rough": 0.55,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "tex": "oak_veneer_01_diff",
-   "size": 1.2,
-   "tint": [
-    0.6039,
-    0.4157,
-    0.2431
-   ],
-   "tintFac": 0.6,
-   "tintMode": "mul",
-   "bright": 0.9
-  },
-  "Oak light.001": {
-   "kind": "tri",
-   "color": [
-    0.9063,
-    0.9063,
-    0.9063
-   ],
-   "rough": 0.5,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "tex": "oak_veneer_01_diff",
-   "size": 1.2,
-   "tint": [
-    0.7882,
-    0.5843,
-    0.3765
-   ],
-   "tintFac": 0.4,
-   "tintMode": "mul",
-   "bright": 1.1
-  },
-  "Oak.001": {
-   "kind": "tri",
-   "color": [
-    0.9063,
-    0.9063,
-    0.9063
-   ],
-   "rough": 0.5,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "tex": "oak_veneer_01_diff",
-   "size": 1.2,
-   "tint": [
-    0.6902,
-    0.4784,
-    0.2706
-   ],
-   "tintFac": 0.6,
-   "tintMode": "mul",
-   "bright": 1.0
-  },
-  "Porcelain concrete look.001": {
-   "kind": "tri",
-   "color": [
-    0.9063,
-    0.9063,
-    0.9063
-   ],
-   "rough": 0.5,
+   "rough": 0.4,
    "metal": 0.0,
    "transmission": 0.0,
    "tex": "concrete_floor_02_diff",
    "size": 2.0,
    "tint": [
-    0.2784,
-    0.2627,
-    0.2471
+    0.2431,
+    0.2431,
+    0.2431
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.6,
-   "joints": [
-    0.6,
-    0.6,
-    0.004
-   ],
-   "jointColor": [
-    0.1176,
-    0.1098,
-    0.102
-   ],
-   "floor": true
+   "bright": 0.6
   },
-  "Porcelain dark": {
+  "Porcelain grey 60x60": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -477,13 +447,24 @@
    "tex": "concrete_floor_02_diff",
    "size": 2.0,
    "tint": [
-    0.2902,
-    0.2745,
-    0.2588
+    0.2275,
+    0.2275,
+    0.2275
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.6
+   "bright": 0.6,
+   "joints": [
+    0.6,
+    0.6,
+    0.003
+   ],
+   "jointColor": [
+    0.0824,
+    0.0824,
+    0.0824
+   ],
+   "floor": true
   },
   "Reeded glass": {
    "kind": "plain",
@@ -496,6 +477,22 @@
    "metal": 0.0,
    "transmission": 0.85
   },
+  "Rubber graphite": {
+   "kind": "speckle",
+   "color": [
+    0.149,
+    0.149,
+    0.149
+   ],
+   "rough": 0.85,
+   "metal": 0.0,
+   "transmission": 0.0,
+   "fleck": [
+    0.3333,
+    0.3333,
+    0.3333
+   ]
+  },
   "Rubber plate": {
    "kind": "plain",
    "color": [
@@ -506,22 +503,6 @@
    "rough": 0.7,
    "metal": 0.0,
    "transmission": 0.0
-  },
-  "Rubber speckled": {
-   "kind": "speckle",
-   "color": [
-    0.1686,
-    0.1647,
-    0.1608
-   ],
-   "rough": 0.85,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "fleck": [
-    0.4157,
-    0.4039,
-    0.3882
-   ]
   },
   "Rubber tiles 30 mm": {
    "kind": "tri",
@@ -572,18 +553,7 @@
     0.2275
    ]
   },
-  "Sertay yellow": {
-   "kind": "plain",
-   "color": [
-    0.9098,
-    0.7255,
-    0.0471
-   ],
-   "rough": 0.35,
-   "metal": 0.3,
-   "transmission": 0.0
-  },
-  "Shower floor": {
+  "Shower floor graphite": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -596,9 +566,9 @@
    "tex": "concrete_wall_006_diff",
    "size": 2.4,
    "tint": [
-    0.3059,
-    0.2745,
-    0.2471
+    0.2,
+    0.2,
+    0.2
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
@@ -606,12 +576,12 @@
    "joints": [
     0.3,
     0.6,
-    0.004
+    0.003
    ],
    "jointColor": [
-    0.1176,
-    0.1059,
-    0.0941
+    0.0706,
+    0.0706,
+    0.0706
    ],
    "floor": true
   },
@@ -626,7 +596,7 @@
    "metal": 0.9,
    "transmission": 0.0
   },
-  "Thermo aspen": {
+  "Thermo wood dark": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -639,41 +609,41 @@
    "tex": "oak_veneer_01_diff",
    "size": 1.0,
    "tint": [
-    0.6275,
-    0.4,
-    0.2275
+    0.2902,
+    0.2118,
+    0.1569
    ],
-   "tintFac": 0.7,
+   "tintFac": 0.85,
    "tintMode": "mul",
-   "bright": 1.0,
+   "bright": 0.7,
    "joints": [
     4.0,
     0.095,
     0.003
    ],
    "jointColor": [
-    0.1647,
-    0.102,
-    0.0627
+    0.0784,
+    0.0549,
+    0.0392
    ],
    "floor": false
   },
-  "Tile dark.001": {
+  "Tile graphite": {
    "kind": "tri",
    "color": [
     0.9063,
     0.9063,
     0.9063
    ],
-   "rough": 0.35,
+   "rough": 0.3,
    "metal": 0.0,
    "transmission": 0.0,
    "tex": "concrete_wall_006_diff",
    "size": 2.4,
    "tint": [
-    0.3529,
-    0.3137,
-    0.2824
+    0.1804,
+    0.1804,
+    0.1804
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
@@ -681,12 +651,12 @@
    "joints": [
     0.6,
     1.2,
-    0.0025
+    0.002
    ],
    "jointColor": [
-    0.1373,
-    0.1216,
-    0.1098
+    0.0667,
+    0.0667,
+    0.0667
    ],
    "floor": false
   },
@@ -714,8 +684,8 @@
    "power": 140.0,
    "color": [
     1.0,
-    0.78,
-    0.55
+    0.92,
+    0.84
    ],
    "size": [
     0.8,
@@ -738,8 +708,8 @@
    "power": 140.0,
    "color": [
     1.0,
-    0.78,
-    0.55
+    0.92,
+    0.84
    ],
    "size": [
     0.8,
@@ -762,8 +732,8 @@
    "power": 140.0,
    "color": [
     1.0,
-    0.78,
-    0.55
+    0.92,
+    0.84
    ],
    "size": [
     0.8,
@@ -786,8 +756,8 @@
    "power": 140.0,
    "color": [
     1.0,
-    0.78,
-    0.55
+    0.92,
+    0.84
    ],
    "size": [
     0.8,
@@ -810,8 +780,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -834,8 +804,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -858,8 +828,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -882,8 +852,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -906,8 +876,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -930,8 +900,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -954,8 +924,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -978,8 +948,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1002,8 +972,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1026,8 +996,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1050,8 +1020,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1074,8 +1044,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1098,8 +1068,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1122,8 +1092,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1146,8 +1116,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1170,8 +1140,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
@@ -1194,8 +1164,8 @@
    "power": 150.0,
    "color": [
     1.0,
-    0.8,
-    0.6
+    0.93,
+    0.86
    ],
    "size": [
     1.0,
