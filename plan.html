@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Спортзал — план</title>
+<style>
+  :root { --bg:#141312; --fg:#f1ece4; --muted:#b5aca0; --accent:#ffb066; --panel:#1f1d1b; --line:#3a3632; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow:hidden; }
+  header { position:fixed; top:0; left:0; right:0; height:52px; display:flex; align-items:center; gap:12px; padding:0 16px; background:var(--panel); border-bottom:1px solid var(--line); z-index:2; }
+  header h1 { margin:0; font-size:17px; font-weight:650; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  header .sp { flex:1; }
+  a.btn, button { font:inherit; font-size:14px; color:var(--fg); background:#2b2825; border:1px solid var(--line); border-radius:8px; padding:6px 11px; text-decoration:none; cursor:pointer; white-space:nowrap; }
+  a.btn.main { background:var(--accent); color:#1b140c; border-color:var(--accent); font-weight:650; }
+  button:hover, a.btn:hover { filter:brightness(1.15); }
+  #stage { position:fixed; top:52px; left:0; right:0; bottom:0; overflow:hidden; cursor:grab; touch-action:none; background:#2a2826; }
+  #stage.drag { cursor:grabbing; }
+  #plan { position:absolute; left:0; top:0; transform-origin:0 0; box-shadow:0 6px 30px rgba(0,0,0,.45); background:#fff; user-select:none; -webkit-user-drag:none; }
+  #zoom { position:fixed; right:16px; bottom:16px; display:flex; gap:6px; z-index:2; }
+  #zoom button { width:40px; height:40px; padding:0; font-size:20px; background:var(--panel); }
+  #zoom button.fit { width:auto; padding:0 12px; font-size:14px; }
+  @media (max-width:560px) { header h1 { font-size:15px; } .hide-sm { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">План</h1>
+  <span class="sp"></span>
+  <a class="btn hide-sm" id="raw" href="plan.svg" target="_blank">SVG</a>
+  <a class="btn main" href="./">Прогулка 3D</a>
+</header>
+<div id="stage"><img id="plan" src="plan.svg" alt="План помещения" draggable="false"></div>
+<div id="zoom">
+  <button id="zin" title="Крупнее">+</button>
+  <button id="zout" title="Мельче">−</button>
+  <button id="zfit" class="fit" title="Весь план">Весь план</button>
+</div>
+<script>
+const stage = document.getElementById('stage'), img = document.getElementById('plan');
+let s = 1, x = 0, y = 0;
+const apply = () => { img.style.transform = `translate(${x}px, ${y}px) scale(${s})`; };
+function fit() {
+  const W = stage.clientWidth, H = stage.clientHeight, w = img.naturalWidth || 1060, h = img.naturalHeight || 1592;
+  img.style.width = w + 'px'; img.style.height = h + 'px';
+  s = Math.min(W / w, H / h) * 0.96;
+  x = (W - w * s) / 2; y = (H - h * s) / 2;
+  apply();
+}
+function zoomAt(k, cx, cy) {
+  const ns = Math.max(0.1, Math.min(8, s * k));
+  x = cx - (cx - x) * ns / s; y = cy - (cy - y) * ns / s; s = ns; apply();
+}
+img.addEventListener('load', fit);
+if (img.complete) fit();
+addEventListener('resize', fit);
+stage.addEventListener('wheel', (e) => {
+  e.preventDefault();
+  const r = stage.getBoundingClientRect();
+  zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
+}, { passive: false });
+const pts = new Map();
+let last = null;
+stage.addEventListener('pointerdown', (e) => { stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); stage.classList.add('drag'); last = null; });
+stage.addEventListener('pointermove', (e) => {
+  if (!pts.has(e.pointerId)) return;
+  const prev = pts.get(e.pointerId);
+  pts.set(e.pointerId, [e.clientX, e.clientY]);
+  if (pts.size === 1) { x += e.clientX - prev[0]; y += e.clientY - prev[1]; apply(); return; }
+  const [a, b] = [...pts.values()];
+  const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const r = stage.getBoundingClientRect();
+  const cx = (a[0] + b[0]) / 2 - r.left, cy = (a[1] + b[1]) / 2 - r.top;
+  if (last) { zoomAt(d / last.d, cx, cy); x += cx - last.cx; y += cy - last.cy; apply(); }
+  last = { d, cx, cy };
+});
+const up = (e) => { pts.delete(e.pointerId); last = null; if (!pts.size) stage.classList.remove('drag'); };
+stage.addEventListener('pointerup', up);
+stage.addEventListener('pointercancel', up);
+const center = (k) => zoomAt(k, stage.clientWidth / 2, stage.clientHeight / 2);
+document.getElementById('zin').onclick = () => center(1.4);
+document.getElementById('zout').onclick = () => center(1 / 1.4);
+document.getElementById('zfit').onclick = fit;
+fetch('scene.json').then((r) => r.json()).then((d) => {
+  if (d.version) document.getElementById('title').textContent = 'План ' + d.version;
+}).catch(() => {});
+</script>
+</body>
+</html>

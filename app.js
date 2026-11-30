@@ -134,6 +134,7 @@ let ready = false;
 async function load() {
   status('Загружаю сцену…');
   const info = await (await fetch('scene.json')).json();
+  if (info.version) { $('title').textContent = 'Спортзал — дизайн ' + info.version; document.title = 'Спортзал ' + info.version + ' — прогулка'; }
   new RGBELoader().load('env.hdr', (hdr) => {
     hdr.mapping = THREE.EquirectangularReflectionMapping;
     scene.background = hdr;
@@ -166,9 +167,9 @@ async function load() {
     const g = o.geometry.clone().applyMatrix4(o.matrixWorld);
     g.computeBoundingBox();
     const bb = g.boundingBox;
-    const dm = full.match(/^Door (.+?) leaf (\d+)/);
+    const dm = full.match(/^Door (.+?) leaf (\d+)/) || full.match(/^(Turnstile \d+) arm$/);
     if (dm) {
-      const key = dm[1] + '#' + dm[2];
+      const key = dm[1] + '#' + (dm[2] || 'arm');
       if (!doorParts.has(key)) doorParts.set(key, []);
       doorParts.get(key).push({ g, mat, handle: / handle$/.test(full) });
       continue;
@@ -203,7 +204,8 @@ async function load() {
     const hb = new THREE.Box3();
     parts.filter((p) => p.handle).forEach((p) => hb.union(p.g.boundingBox));
     const c = box.getCenter(new THREE.Vector3());
-    const hc = hb.isEmpty() ? c : hb.getCenter(new THREE.Vector3());
+    // turnstile arm: no handle, hinge at the post end (min); door: hinge opposite the handle
+    const hc = hb.isEmpty() ? box.max.clone() : hb.getCenter(new THREE.Vector3());
     const hinge = c.clone();
     if (alongX) hinge.x = hc.x > c.x ? box.min.x : box.max.x; else hinge.z = hc.z > c.z ? box.min.z : box.max.z;
     const pivot = new THREE.Group();
@@ -248,7 +250,7 @@ async function load() {
   const s = info.start;
   setView(new THREE.Vector3(s.pos[0], EYE, s.pos[2]), new THREE.Vector3(...s.dir));
   ready = true;
-  window.walk = { colliders, doors, pos };            // for debugging in the browser console
+  window.walk = { colliders, doors, pos, setView };   // for debugging in the browser console
   $('go').disabled = false;
   $('go').textContent = isTouch ? 'Начать' : 'Начать (клик)';
   status('');
