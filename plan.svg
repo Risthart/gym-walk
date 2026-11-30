@@ -15,7 +15,7 @@
 <rect x="842.8" y="802.9" width="160.2" height="117.0" fill="#B5D4F4" stroke="#185FA5" stroke-width="0.8"/>
 <rect x="910.3" y="544.5" width="92.7" height="125.1" fill="#E9C99A" stroke="#854F0B" stroke-width="0.8"/>
 <rect x="683.5" y="539.2" width="148.5" height="109.4" fill="#C0DD97" stroke="#3B6D11" stroke-width="0.8"/>
-<rect x="377.5" y="536.0" width="108.0" height="383.9" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.8"/>
+<rect x="377.5" y="648.5" width="108.0" height="271.4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.8"/>
 <rect x="338.8" y="755.6" width="38.7" height="76.5" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.8"/>
 <rect x="246.1" y="528.4" width="126.9" height="97.7" fill="#CECBF6" stroke="#534AB7" stroke-width="0.8"/>
 <rect x="58.0" y="914.9" width="280.8" height="5.0" fill="#888780"/>
@@ -147,10 +147,10 @@
 <text x="737.5" y="592.9" font-size="12" font-weight="600" fill="#27500A" text-anchor="middle">Процедурная</text>
 <text x="737.5" y="605.9" font-size="11" font-weight="400" fill="#27500A" text-anchor="middle">8,0 м²</text>
 <text x="431.5" y="781.9" font-size="12" font-weight="600" fill="#633806" text-anchor="middle">Коридор</text>
-<text x="431.5" y="794.9" font-size="11" font-weight="400" fill="#633806" text-anchor="middle">20,5 м²</text>
+<text x="431.5" y="794.9" font-size="11" font-weight="400" fill="#633806" text-anchor="middle">14,5 м²</text>
 <text x="328.0" y="570.4" font-size="12" font-weight="600" fill="#3C3489" text-anchor="middle">Персонал</text>
 <text x="328.0" y="583.4" font-size="11" font-weight="400" fill="#3C3489" text-anchor="middle">6,1 м²</text>
-<text x="512.5" y="315.9" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Основной зал ≈ 214,6 м²</text>
+<text x="512.5" y="315.9" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Основной зал ≈ 220,6 м²</text>
 <text x="656.5" y="781.9" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Стеклянная зона ≈ 45,1 м²</text>
 <text x="656.5" y="794.9" font-size="11" font-weight="400" fill="#2C2C2A" text-anchor="middle">назначение — обсудить</text>
 <circle cx="481.0" cy="962.6" r="9" fill="#E24B4A"/>
@@ -321,5 +321,5 @@
 <text x="676.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">отделка</text>
 <circle cx="738" cy="1584" r="7" fill="#5F5E5A"/>
 <text x="749.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">есть</text>
-<text x="40.0" y="1612.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Пол ≈ 389,1 м² · Ж ≈ 35,8 · М ≈ 51,6 · персонал ≈ 6,1 · процедурная ≈ 8,0 · зал ≈ 214,6 · стеклянная зона ≈ 45,1 · нагрузка 10–15 чел.</text>
+<text x="40.0" y="1612.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Пол ≈ 389,1 м² · Ж ≈ 35,8 · М ≈ 51,6 · персонал ≈ 6,1 · процедурная ≈ 8,0 · зал ≈ 220,6 · стеклянная зона ≈ 45,1 · нагрузка 10–15 чел.</text>
 </svg>
