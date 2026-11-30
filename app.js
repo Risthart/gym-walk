@@ -7,6 +7,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const EYE = 1.65, RADIUS = 0.25, WALK = 1.6, RUN = 3.4;
 const $ = (id) => document.getElementById(id);
+const V = new URL(import.meta.url).search;   // ?v=<publish stamp>: fresh files after every publish
 const status = (t) => { $('status').textContent = t; };
 const isTouch = matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window;
 
@@ -51,7 +52,7 @@ const texLoader = new THREE.TextureLoader();
 const texCache = {};
 function tex(name) {
   if (!texCache[name]) {
-    const t = texLoader.load('tex/' + name + '.jpg');
+    const t = texLoader.load('tex/' + name + '.jpg' + V);
     t.colorSpace = THREE.SRGBColorSpace;
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
     t.anisotropy = renderer.capabilities.getMaxAnisotropy();
@@ -133,9 +134,9 @@ let ready = false;
 
 async function load() {
   status('Загружаю сцену…');
-  const info = await (await fetch('scene.json')).json();
+  const info = await (await fetch('scene.json' + V)).json();
   if (info.version) { $('title').textContent = 'Спортзал — дизайн ' + info.version; document.title = 'Спортзал ' + info.version + ' — прогулка'; }
-  new RGBELoader().load('env.hdr', (hdr) => {
+  new RGBELoader().load('env.hdr' + V, (hdr) => {
     hdr.mapping = THREE.EquirectangularReflectionMapping;
     scene.background = hdr;
     scene.backgroundIntensity = 1.2;
@@ -145,7 +146,7 @@ async function load() {
     pm.dispose();
   });
 
-  const gltf = await new GLTFLoader().loadAsync('gym.glb', (e) => {
+  const gltf = await new GLTFLoader().loadAsync('gym.glb' + V, (e) => {
     if (e.total) status('Загружаю сцену… ' + Math.round(e.loaded / e.total * 100) + '%');
   });
   status('Собираю…');
