@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1632" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1652" font-family="Segoe UI, Arial, sans-serif">
 <title>Gym — раскладка v14</title>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="context-stroke"/></marker></defs>
-<rect x="0" y="0" width="1060" height="1632" fill="#ffffff"/>
+<rect x="0" y="0" width="1060" height="1652" fill="#ffffff"/>
 <text x="530.0" y="24.0" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle">Gym — раскладка v14 · серое = как есть · цветное = сделать · площади в м²</text>
 <rect x="40.0" y="50.0" width="981.0" height="887.9" fill="#888780"/>
 <rect x="58.0" y="68.0" width="945.0" height="851.9" fill="#F7F6F2"/>
@@ -33,8 +33,8 @@
 <rect x="338.8" y="832.1" width="13.5" height="82.8" fill="#5F5E5A"/>
 <rect x="338.4" y="631.4" width="13.5" height="124.2" fill="#5F5E5A"/>
 <rect x="485.5" y="648.5" width="4.5" height="271.4" fill="#378ADD"/>
-<rect x="485.5" y="648.5" width="126.0" height="4.5" fill="#378ADD"/>
-<rect x="652.0" y="648.5" width="31.5" height="4.5" fill="#378ADD"/>
+<rect x="485.5" y="648.5" width="144.0" height="4.5" fill="#378ADD"/>
+<rect x="670.0" y="648.5" width="13.5" height="4.5" fill="#378ADD"/>
 <rect x="679.0" y="514.9" width="4.5" height="133.7" fill="#378ADD"/>
 <rect x="679.0" y="383.0" width="4.5" height="91.4" fill="#378ADD"/>
 <rect x="679.0" y="383.0" width="324.0" height="4.5" fill="#378ADD"/>
@@ -102,6 +102,60 @@
 <rect x="377.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="413.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="449.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
+<rect x="60.7" y="328.1" width="27.0" height="96.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="74.2" y="379.0" font-size="7" fill="#185FA5" text-anchor="middle">B470</text>
+<rect x="60.7" y="222.3" width="27.0" height="96.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="74.2" y="273.2" font-size="7" fill="#185FA5" text-anchor="middle">B470</text>
+<rect x="116.5" y="377.6" width="63.0" height="24.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="148.0" y="392.5" font-size="7" fill="#185FA5" text-anchor="middle">B330</text>
+<rect x="116.5" y="296.6" width="63.0" height="24.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="148.0" y="311.5" font-size="7" fill="#185FA5" text-anchor="middle">B330</text>
+<rect x="116.5" y="215.6" width="63.0" height="24.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="148.0" y="230.5" font-size="7" fill="#185FA5" text-anchor="middle">B330</text>
+<rect x="60.7" y="150.4" width="31.5" height="49.5" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="76.5" y="177.6" font-size="7" fill="#185FA5" text-anchor="middle">B410</text>
+<rect x="226.8" y="301.1" width="81.0" height="69.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="267.2" y="338.5" font-size="7" fill="#185FA5" text-anchor="middle">B300</text>
+<rect x="229.0" y="202.1" width="76.5" height="65.2" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="267.2" y="237.2" font-size="7" fill="#185FA5" text-anchor="middle">B390</text>
+<rect x="226.8" y="89.6" width="101.2" height="74.2" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="277.4" y="129.2" font-size="7" fill="#185FA5" text-anchor="middle">XL150</text>
+<rect x="179.5" y="321.4" width="31.5" height="31.5" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="195.2" y="339.6" font-size="7" fill="#185FA5" text-anchor="middle">B460</text>
+<rect x="179.5" y="213.3" width="31.5" height="31.5" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="195.2" y="231.6" font-size="7" fill="#185FA5" text-anchor="middle">B460</text>
+<rect x="62.5" y="69.8" width="43.6" height="64.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="84.3" y="104.7" font-size="7" fill="#185FA5" text-anchor="middle">B400</text>
+<rect x="112.0" y="91.8" width="36.0" height="63.0" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="130.0" y="125.8" font-size="7" fill="#185FA5" text-anchor="middle">B360</text>
+<rect x="364.0" y="285.4" width="103.5" height="72.0" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="415.8" y="323.9" font-size="7" fill="#185FA5" text-anchor="middle">F190</text>
+<rect x="494.5" y="314.6" width="49.5" height="42.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="519.2" y="338.5" font-size="7" fill="#185FA5" text-anchor="middle">XL95</text>
+<rect x="571.0" y="323.6" width="83.2" height="33.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="612.6" y="343.0" font-size="7" fill="#185FA5" text-anchor="middle">XL110</text>
+<rect x="688.0" y="287.6" width="76.5" height="69.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="726.2" y="325.0" font-size="7" fill="#185FA5" text-anchor="middle">F180</text>
+<rect x="364.0" y="161.6" width="85.5" height="56.2" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="406.8" y="192.2" font-size="7" fill="#185FA5" text-anchor="middle">XL35</text>
+<rect x="476.5" y="159.4" width="94.5" height="58.5" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="523.8" y="191.1" font-size="7" fill="#185FA5" text-anchor="middle">XL15</text>
+<rect x="598.0" y="172.9" width="65.2" height="45.0" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="630.6" y="197.9" font-size="7" fill="#185FA5" text-anchor="middle">XL50</text>
+<rect x="692.5" y="177.4" width="60.8" height="40.5" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="722.9" y="200.1" font-size="7" fill="#185FA5" text-anchor="middle">XL80</text>
+<rect x="892.8" y="301.1" width="100.4" height="42.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="942.9" y="325.0" font-size="7" fill="#185FA5" text-anchor="middle">ST02</text>
+<rect x="892.8" y="244.8" width="100.4" height="42.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="942.9" y="268.7" font-size="7" fill="#185FA5" text-anchor="middle">ST02</text>
+<rect x="892.8" y="188.6" width="100.4" height="42.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="942.9" y="212.5" font-size="7" fill="#185FA5" text-anchor="middle">ST02</text>
+<rect x="898.6" y="146.3" width="94.5" height="28.8" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="945.9" y="163.2" font-size="7" fill="#185FA5" text-anchor="middle">SE01</text>
+<rect x="937.8" y="104.0" width="55.4" height="30.6" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="965.4" y="121.8" font-size="7" fill="#185FA5" text-anchor="middle">SU01</text>
+<rect x="773.5" y="99.5" width="105.8" height="28.4" fill="#DCE6F0" stroke="#5F5E5A" stroke-width="0.6"/>
+<text x="826.4" y="116.2" font-size="7" fill="#185FA5" text-anchor="middle">SR001</text>
 <path d="M402.2 919.9 L402.2 890.6 A29.2 29.2 0 0 1 431.5 919.9" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M460.8 919.9 L460.8 890.6 A29.2 29.2 0 0 0 431.5 919.9" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M201.1 631.4 L201.1 671.9 A40.5 40.5 0 0 0 241.6 631.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
@@ -150,7 +204,10 @@
 <text x="431.5" y="794.9" font-size="11" font-weight="400" fill="#633806" text-anchor="middle">14,5 м²</text>
 <text x="301.0" y="561.4" font-size="12" font-weight="600" fill="#3C3489" text-anchor="middle">Персонал</text>
 <text x="301.0" y="574.4" font-size="11" font-weight="400" fill="#3C3489" text-anchor="middle">6,1 м²</text>
-<text x="512.5" y="315.9" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Основной зал ≈ 220,6 м²</text>
+<text x="512.5" y="252.8" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Основной зал ≈ 220,6 м²</text>
+<text x="188.5" y="446.4" font-size="12" font-weight="600" fill="#185FA5" text-anchor="middle">Свободные веса</text>
+<text x="557.5" y="122.4" font-size="12" font-weight="600" fill="#185FA5" text-anchor="middle">Тренажёры</text>
+<text x="940.0" y="367.6" font-size="12" font-weight="600" fill="#185FA5" text-anchor="middle">Кардио</text>
 <text x="656.5" y="781.9" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle">Стеклянная зона ≈ 45,1 м²</text>
 <text x="656.5" y="794.9" font-size="11" font-weight="400" fill="#2C2C2A" text-anchor="middle">назначение — обсудить</text>
 <circle cx="481.0" cy="962.6" r="9" fill="#E24B4A"/>
@@ -203,6 +260,8 @@
 <text x="215.5" y="530.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">24</text>
 <circle cx="350.5" cy="550.9" r="9" fill="#EF9F27"/>
 <text x="350.5" y="554.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">25</text>
+<circle cx="512.5" cy="420.4" r="9" fill="#1D9E75"/>
+<text x="512.5" y="424.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">26</text>
 <text x="40.0" y="1010.0" font-size="13" font-weight="600" fill="#2C2C2A" text-anchor="start">Что сделать</text>
 <circle cx="48" cy="1028.0" r="8" fill="#E24B4A"/>
 <text x="48.0" y="1032.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
@@ -279,47 +338,50 @@
 <circle cx="48" cy="1508.0" r="8" fill="#EF9F27"/>
 <text x="48.0" y="1512.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">25</text>
 <text x="62.0" y="1512.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Комната персонала на месте бывшего ресепшна: стены, дверь 80 см со стороны турникетов, столешница с микроволновкой, стеллаж</text>
-<rect x="40" y="1535" width="13" height="13" fill="#888780"/>
-<text x="58.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Есть</text>
-<rect x="92" y="1535" width="13" height="13" fill="#5F5E5A"/>
-<text x="110.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Встроенные шкафчики</text>
-<rect x="245" y="1535" width="13" height="13" fill="#EF9F27"/>
-<text x="263.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Построить</text>
-<rect x="331" y="1535" width="13" height="13" fill="#E24B4A"/>
-<text x="349.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Прорезать / убрать</text>
-<rect x="477" y="1535" width="13" height="13" fill="#F4C0D1" stroke="#993556"/>
-<text x="495.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Женский</text>
-<rect x="550" y="1535" width="13" height="13" fill="#B5D4F4" stroke="#185FA5"/>
-<text x="568.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Мужской</text>
-<rect x="623" y="1535" width="13" height="13" fill="#E9C99A" stroke="#854F0B"/>
-<text x="641.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Сауна</text>
-<rect x="682" y="1535" width="13" height="13" fill="#CECBF6" stroke="#534AB7"/>
-<text x="700.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Персонал</text>
-<rect x="761" y="1535" width="13" height="13" fill="#D3D1C7" stroke="#5F5E5A"/>
-<text x="779.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Склад</text>
-<rect x="820" y="1535" width="13" height="13" fill="#FAEEDA" stroke="#854F0B"/>
-<text x="838.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Вход</text>
-<rect x="872" y="1535" width="13" height="13" fill="#C0DD97" stroke="#3B6D11"/>
-<text x="890.0" y="1546.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Процедурная</text>
-<rect x="40" y="1555" width="13" height="13" fill="#9FE1CB" stroke="#0F6E56"/>
-<text x="58.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Ресепшн</text>
-<rect x="113" y="1555" width="13" height="13" fill="#ffffff" stroke="#5F5E5A"/>
-<text x="131.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Оборудование</text>
-<rect x="219" y="1555" width="13" height="13" fill="#378ADD"/>
-<text x="237.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Стекло</text>
-<path d="M40 1590 L52 1590 A12 12 0 0 1 40 1578" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
-<text x="60.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">дверь и куда открывается</text>
-<line x1="250" y1="1584" x2="290" y2="1584" stroke="#185FA5" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
-<text x="298.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">маршрут</text>
-<circle cx="387" cy="1584" r="7" fill="#E24B4A"/>
-<text x="398.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">прорезать</text>
-<circle cx="473" cy="1584" r="7" fill="#EF9F27"/>
-<text x="484.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">построить</text>
-<circle cx="559" cy="1584" r="7" fill="#1D9E75"/>
-<text x="570.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">оборудование</text>
-<circle cx="665" cy="1584" r="7" fill="#7F77DD"/>
-<text x="676.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">отделка</text>
-<circle cx="738" cy="1584" r="7" fill="#5F5E5A"/>
-<text x="749.0" y="1588.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">есть</text>
-<text x="40.0" y="1612.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Пол ≈ 389,1 м² · Ж ≈ 35,8 · М ≈ 51,6 · персонал ≈ 6,1 · процедурная ≈ 8,0 · зал ≈ 220,6 · стеклянная зона ≈ 45,1 · нагрузка 10–15 чел.</text>
+<circle cx="48" cy="1528.0" r="8" fill="#1D9E75"/>
+<text x="48.0" y="1532.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">26</text>
+<text x="62.0" y="1532.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Тренажёры Sertay, 27 шт.: свободные веса у зеркал, тренажёры в центре, кардио у окон — список в plans/09-equipment.md</text>
+<rect x="40" y="1555" width="13" height="13" fill="#888780"/>
+<text x="58.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Есть</text>
+<rect x="92" y="1555" width="13" height="13" fill="#5F5E5A"/>
+<text x="110.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Встроенные шкафчики</text>
+<rect x="245" y="1555" width="13" height="13" fill="#EF9F27"/>
+<text x="263.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Построить</text>
+<rect x="331" y="1555" width="13" height="13" fill="#E24B4A"/>
+<text x="349.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Прорезать / убрать</text>
+<rect x="477" y="1555" width="13" height="13" fill="#F4C0D1" stroke="#993556"/>
+<text x="495.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Женский</text>
+<rect x="550" y="1555" width="13" height="13" fill="#B5D4F4" stroke="#185FA5"/>
+<text x="568.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Мужской</text>
+<rect x="623" y="1555" width="13" height="13" fill="#E9C99A" stroke="#854F0B"/>
+<text x="641.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Сауна</text>
+<rect x="682" y="1555" width="13" height="13" fill="#CECBF6" stroke="#534AB7"/>
+<text x="700.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Персонал</text>
+<rect x="761" y="1555" width="13" height="13" fill="#D3D1C7" stroke="#5F5E5A"/>
+<text x="779.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Склад</text>
+<rect x="820" y="1555" width="13" height="13" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="838.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Вход</text>
+<rect x="872" y="1555" width="13" height="13" fill="#C0DD97" stroke="#3B6D11"/>
+<text x="890.0" y="1566.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Процедурная</text>
+<rect x="40" y="1575" width="13" height="13" fill="#9FE1CB" stroke="#0F6E56"/>
+<text x="58.0" y="1586.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Ресепшн</text>
+<rect x="113" y="1575" width="13" height="13" fill="#ffffff" stroke="#5F5E5A"/>
+<text x="131.0" y="1586.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Оборудование</text>
+<rect x="219" y="1575" width="13" height="13" fill="#378ADD"/>
+<text x="237.0" y="1586.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Стекло</text>
+<path d="M40 1610 L52 1610 A12 12 0 0 1 40 1598" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
+<text x="60.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">дверь и куда открывается</text>
+<line x1="250" y1="1604" x2="290" y2="1604" stroke="#185FA5" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="298.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">маршрут</text>
+<circle cx="387" cy="1604" r="7" fill="#E24B4A"/>
+<text x="398.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">прорезать</text>
+<circle cx="473" cy="1604" r="7" fill="#EF9F27"/>
+<text x="484.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">построить</text>
+<circle cx="559" cy="1604" r="7" fill="#1D9E75"/>
+<text x="570.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">оборудование</text>
+<circle cx="665" cy="1604" r="7" fill="#7F77DD"/>
+<text x="676.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">отделка</text>
+<circle cx="738" cy="1604" r="7" fill="#5F5E5A"/>
+<text x="749.0" y="1608.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">есть</text>
+<text x="40.0" y="1632.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Пол ≈ 389,1 м² · Ж ≈ 35,8 · М ≈ 51,6 · персонал ≈ 6,1 · процедурная ≈ 8,0 · зал ≈ 220,6 · стеклянная зона ≈ 45,1 · нагрузка 10–15 чел.</text>
 </svg>
