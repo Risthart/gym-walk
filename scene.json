@@ -32,6 +32,17 @@
    ],
    "floor": false
   },
+  "Black fluted": {
+   "kind": "plain",
+   "color": [
+    0.0824,
+    0.0784,
+    0.0784
+   ],
+   "rough": 0.55,
+   "metal": 0.0,
+   "transmission": 0.0
+  },
   "Black matte fittings": {
    "kind": "plain",
    "color": [
@@ -347,23 +358,6 @@
     0.0
    ]
   },
-  "Neon": {
-   "kind": "plain",
-   "color": [
-    1.0,
-    0.702,
-    0.4196
-   ],
-   "rough": 0.5,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "emit": 25.0,
-   "emitColor": [
-    1.0,
-    0.702,
-    0.4196
-   ]
-  },
   "Oak cladding": {
    "kind": "tri",
    "color": [
@@ -427,27 +421,6 @@
    "tintMode": "mul",
    "bright": 1.0
   },
-  "Old brick": {
-   "kind": "tri",
-   "color": [
-    0.9063,
-    0.9063,
-    0.9063
-   ],
-   "rough": 0.85,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "tex": "factory_brick_diff",
-   "size": 2.0,
-   "tint": [
-    0.6275,
-    0.3333,
-    0.2275
-   ],
-   "tintFac": 0.25,
-   "tintMode": "mul",
-   "bright": 1.0
-  },
   "Porcelain concrete look.001": {
    "kind": "tri",
    "color": [
@@ -500,6 +473,17 @@
    "tintFac": 0.9,
    "tintMode": "mul",
    "bright": 0.6
+  },
+  "Reeded glass": {
+   "kind": "plain",
+   "color": [
+    0.902,
+    0.9255,
+    0.9255
+   ],
+   "rough": 0.3,
+   "metal": 0.0,
+   "transmission": 0.85
   },
   "Rubber speckled": {
    "kind": "speckle",

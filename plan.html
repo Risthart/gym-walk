@@ -26,10 +26,10 @@
 <header>
   <h1 id="title">План</h1>
   <span class="sp"></span>
-  <a class="btn hide-sm" id="raw" href="plan.svg?v=20261130191014" target="_blank">SVG</a>
+  <a class="btn hide-sm" id="raw" href="plan.svg" target="_blank">SVG</a>
   <a class="btn main" href="./">Прогулка 3D</a>
 </header>
-<div id="stage"><img id="plan" src="plan.svg?v=20261130191014" alt="План помещения" draggable="false"></div>
+<div id="stage"><img id="plan" alt="План помещения" draggable="false"></div>
 <div id="zoom">
   <button id="zin" title="Крупнее">+</button>
   <button id="zout" title="Мельче">−</button>
@@ -51,7 +51,8 @@ function zoomAt(k, cx, cy) {
   x = cx - (cx - x) * ns / s; y = cy - (cy - y) * ns / s; s = ns; apply();
 }
 img.addEventListener('load', fit);
-if (img.complete) fit();
+// GitHub Pages caches files for 10 min: always take the latest plan
+fetch('plan.svg', { cache: 'no-store' }).then((r) => r.blob()).then((b) => { img.src = URL.createObjectURL(b); });
 addEventListener('resize', fit);
 stage.addEventListener('wheel', (e) => {
   e.preventDefault();
@@ -80,7 +81,7 @@ const center = (k) => zoomAt(k, stage.clientWidth / 2, stage.clientHeight / 2);
 document.getElementById('zin').onclick = () => center(1.4);
 document.getElementById('zout').onclick = () => center(1 / 1.4);
 document.getElementById('zfit').onclick = fit;
-fetch('scene.json?v=20261130191014').then((r) => r.json()).then((d) => {
+fetch('scene.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
   if (d.version) document.getElementById('title').textContent = 'План ' + d.version;
 }).catch(() => {});
 </script>

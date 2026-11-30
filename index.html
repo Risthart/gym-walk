@@ -70,6 +70,10 @@
   <a class="plan" href="plan.html">Посмотреть план помещения</a>
   <div id="status"></div>
 </div></div>
-<script type="module" src="app.js?v=20261130191014"></script>
+<script type="module">
+// the page itself may stay cached for up to 10 min (GitHub Pages), the code never: load app.js uncached
+const src = await (await fetch('app.js', { cache: 'no-store' })).text();
+await import(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })));
+</script>
 </body>
 </html>
