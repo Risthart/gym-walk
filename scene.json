@@ -609,6 +609,23 @@
    ],
    "floor": true
   },
+  "Sign white": {
+   "kind": "plain",
+   "color": [
+    0.9569,
+    0.9569,
+    0.949
+   ],
+   "rough": 0.4,
+   "metal": 0.0,
+   "transmission": 0.0,
+   "emit": 1.2,
+   "emitColor": [
+    0.9569,
+    0.9569,
+    0.949
+   ]
+  },
   "Spiral duct dark": {
    "kind": "plain",
    "color": [
