@@ -213,18 +213,43 @@ async function load() {
     scene.add(m);
   }
 
-  // doors: pivot on the hinge edge (opposite the handle), swing away from the visitor
-  for (const parts of doorParts.values()) {
+  // doors: hinge and swing side as on the plan (scene.json doors, from DOORS of the layout data):
+  // hinge at (x, y) of the opening (double door: both ends), leaf opens to the side dr.
+  // Turnstile arms: hinge at the post, swing away from the visitor.
+  const planDoors = new Map((info.doors || []).map((d) => [d.name, d]));
+  for (const [key, parts] of doorParts) {
+    const [dname, leafIdx] = key.split('#');
     const box = new THREE.Box3();
     parts.forEach((p) => { p.g.computeBoundingBox(); box.union(p.g.boundingBox); });
     const alongX = (box.max.x - box.min.x) > (box.max.z - box.min.z);
-    const hb = new THREE.Box3();
-    parts.filter((p) => p.handle).forEach((p) => hb.union(p.g.boundingBox));
+    const ax = alongX ? 'x' : 'z';
     const c = box.getCenter(new THREE.Vector3());
-    // turnstile arm: no handle, hinge at the post end (min); door: hinge opposite the handle
-    const hc = hb.isEmpty() ? box.max.clone() : hb.getCenter(new THREE.Vector3());
     const hinge = c.clone();
-    if (alongX) hinge.x = hc.x > c.x ? box.min.x : box.max.x; else hinge.z = hc.z > c.z ? box.min.z : box.max.z;
+    const pd = planDoors.get(dname);
+    let fixed = 0;
+    if (pd) {
+      // plan hinge along the wall, Blender cm -> three m (Blender y -> three -z)
+      const end = pd.double && leafIdx === '1' ? pd.w : 0;
+      const ha = pd.axis === 'h' ? (pd.x + end) / 100 : -(pd.y + end) / 100;
+      hinge[ax] = Math.abs(box.min[ax] - ha) < Math.abs(box.max[ax] - ha) ? box.min[ax] : box.max[ax];
+      // handle on the latch side (the end away from the hinge)
+      for (const p of parts.filter((q) => q.handle)) {
+        const hc = p.g.boundingBox.getCenter(new THREE.Vector3());
+        if (Math.abs(hc[ax] - hinge[ax]) < Math.abs(hc[ax] - c[ax])) {
+          const t = new THREE.Vector3(); t[ax] = 2 * (c[ax] - hc[ax]);
+          p.g.translate(t.x, t.y, t.z);
+        }
+      }
+      // opening side: Blender +y*dr ('h') -> three -z*dr; Blender +x*dr ('v') -> three +x*dr
+      const n = pd.axis === 'h' ? new THREE.Vector3(0, 0, -pd.dr) : new THREE.Vector3(pd.dr, 0, 0);
+      const u0 = new THREE.Vector3().subVectors(c, hinge).setY(0).normalize();
+      fixed = new THREE.Vector3(u0.z, 0, -u0.x).dot(n) > 0 ? 1 : -1;
+    } else {
+      const hb = new THREE.Box3();
+      parts.filter((p) => p.handle).forEach((p) => hb.union(p.g.boundingBox));
+      const hc = hb.isEmpty() ? box.max.clone() : hb.getCenter(new THREE.Vector3());
+      hinge[ax] = hc[ax] > c[ax] ? box.min[ax] : box.max[ax];
+    }
     const pivot = new THREE.Group();
     pivot.position.copy(hinge);
     for (const p of parts) {
@@ -235,7 +260,7 @@ async function load() {
     }
     scene.add(pivot);
     const u = new THREE.Vector3().subVectors(c, hinge).setY(0).normalize();   // hinge -> latch
-    doors.push({ pivot, center: c, u, alongX, angle: 0, sign: 0 });
+    doors.push({ name: dname, pivot, center: c, u, alongX, angle: 0, sign: 0, fixed });
   }
 
   // lights (Blender W -> three intensity, see export_web.py)
@@ -433,7 +458,8 @@ renderer.setAnimationLoop(() => {
     for (const d of doors) {
       const dx = pos.x - d.center.x, dz = pos.z - d.center.z;
       const near = Math.hypot(dx, dz) < 1.5;
-      if (near && d.sign === 0) {
+      if (d.fixed) d.sign = d.fixed;                              // plan door: always opens to its side
+      else if (near && d.sign === 0) {
         // normal of the door plane, pointing away from the visitor
         const n = d.alongX ? new THREE.Vector3(0, 0, dz > 0 ? -1 : 1) : new THREE.Vector3(dx > 0 ? -1 : 1, 0, 0);
         const tip = new THREE.Vector3(d.u.z, 0, -d.u.x);           // tip motion for +angle
@@ -441,7 +467,7 @@ renderer.setAnimationLoop(() => {
       }
       const target = near ? d.sign * Math.PI * 0.5 : 0;
       d.angle += (target - d.angle) * Math.min(1, dt * 5);
-      if (!near && Math.abs(d.angle) < 0.01) { d.angle = 0; d.sign = 0; }
+      if (!near && Math.abs(d.angle) < 0.01) { d.angle = 0; if (!d.fixed) d.sign = 0; }
       d.pivot.rotation.y = d.angle;
     }
     if ((mapTick++ & 3) === 0) drawMap();
