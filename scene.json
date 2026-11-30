@@ -20,6 +20,7 @@
    "tintFac": 0.8,
    "tintMode": "mul",
    "bright": 0.8,
+   "sat": 1.0,
    "joints": [
     6.0,
     0.095,
@@ -75,6 +76,39 @@
    "rough": 0.55,
    "metal": 0.0,
    "transmission": 0.0
+  },
+  "Black rubber mats": {
+   "kind": "tri",
+   "color": [
+    0.9063,
+    0.9063,
+    0.9063
+   ],
+   "rough": 0.875,
+   "metal": 0.0,
+   "transmission": 0.0,
+   "tex": "rubber_tiles_diff",
+   "size": 2.0,
+   "tint": [
+    0.102,
+    0.102,
+    0.102
+   ],
+   "tintFac": 0.9,
+   "tintMode": "mul",
+   "bright": 0.55,
+   "sat": 0.0,
+   "joints": [
+    1.0,
+    1.0,
+    0.003
+   ],
+   "jointColor": [
+    0.0314,
+    0.0314,
+    0.0314
+   ],
+   "floor": true
   },
   "Black steel": {
    "kind": "plain",
@@ -139,7 +173,8 @@
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.6
+   "bright": 0.6,
+   "sat": 0.0
   },
   "Ceramic": {
    "kind": "plain",
@@ -343,13 +378,14 @@
    "tex": "concrete_wall_008_diff",
    "size": 4.0,
    "tint": [
-    0.4863,
-    0.4863,
-    0.4863
+    0.6039,
+    0.6039,
+    0.6039
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.85
+   "bright": 1.0,
+   "sat": 0.0
   },
   "Mirror": {
    "kind": "plain",
@@ -432,7 +468,8 @@
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.6
+   "bright": 0.6,
+   "sat": 0.0
   },
   "Porcelain grey 60x60": {
    "kind": "tri",
@@ -454,6 +491,7 @@
    "tintFac": 0.9,
    "tintMode": "mul",
    "bright": 0.6,
+   "sat": 0.0,
    "joints": [
     0.6,
     0.6,
@@ -477,22 +515,6 @@
    "metal": 0.0,
    "transmission": 0.85
   },
-  "Rubber graphite": {
-   "kind": "speckle",
-   "color": [
-    0.149,
-    0.149,
-    0.149
-   ],
-   "rough": 0.85,
-   "metal": 0.0,
-   "transmission": 0.0,
-   "fleck": [
-    0.3333,
-    0.3333,
-    0.3333
-   ]
-  },
   "Rubber plate": {
    "kind": "plain",
    "color": [
@@ -504,7 +526,7 @@
    "metal": 0.0,
    "transmission": 0.0
   },
-  "Rubber tiles 30 mm": {
+  "Rubber tiles 30 mm.001": {
    "kind": "tri",
    "color": [
     0.9063,
@@ -519,11 +541,12 @@
    "tint": [
     0.1098,
     0.1098,
-    0.1137
+    0.1098
    ],
    "tintFac": 0.9,
    "tintMode": "mul",
-   "bright": 0.7
+   "bright": 0.6,
+   "sat": 0.0
   },
   "Sauna stones": {
    "kind": "plain",
@@ -573,6 +596,7 @@
    "tintFac": 0.9,
    "tintMode": "mul",
    "bright": 0.55,
+   "sat": 0.0,
    "joints": [
     0.3,
     0.6,
@@ -616,6 +640,7 @@
    "tintFac": 0.85,
    "tintMode": "mul",
    "bright": 0.7,
+   "sat": 1.0,
    "joints": [
     4.0,
     0.095,
@@ -648,6 +673,7 @@
    "tintFac": 0.9,
    "tintMode": "mul",
    "bright": 0.6,
+   "sat": 0.0,
    "joints": [
     0.6,
     1.2,

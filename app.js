@@ -87,7 +87,7 @@ function triplanar(p) {
   const u = {
     tMap: { value: tex(p.tex) }, uSize: { value: p.size }, uTint: { value: tint },
     uTintFac: { value: p.tintFac || 0 }, uMul: { value: p.tintMode === 'mix' ? 0 : 1 },
-    uBright: { value: p.bright || 1 },
+    uBright: { value: p.bright || 1 }, uSat: { value: p.sat === undefined ? 1 : p.sat },
     uJoints: { value: new THREE.Vector3(...(p.joints || [0, 0, 0])) }, uJointCol: { value: joint },
     uFloor: { value: p.floor ? 1 : 0 },
   };
@@ -99,7 +99,7 @@ function triplanar(p) {
     sh.fragmentShader = sh.fragmentShader
       .replace('#include <common>', `#include <common>
 varying vec3 vWP; varying vec3 vWN;
-uniform sampler2D tMap; uniform float uSize, uTintFac, uMul, uBright, uFloor;
+uniform sampler2D tMap; uniform float uSize, uTintFac, uMul, uBright, uFloor, uSat;
 uniform vec3 uTint, uJointCol, uJoints;`)
       .replace('#include <map_fragment>', `
 {
@@ -109,6 +109,7 @@ uniform vec3 uTint, uJointCol, uJoints;`)
   N = max(N - 0.25, 0.0); N /= (N.x + N.y + N.z + 1e-5);
   vec3 q = P / uSize;
   vec3 c = texture2D(tMap, q.yz).rgb * N.x + texture2D(tMap, q.xz).rgb * N.y + texture2D(tMap, q.xy).rgb * N.z;
+  c = mix(vec3(dot(c, vec3(0.2126, 0.7152, 0.0722))), c, uSat);   // 0 = grey texture (no colour cast)
   vec3 t = uMul > 0.5 ? c * uTint : uTint;
   c = mix(c, t, uTintFac) * uBright;
   if (uJoints.x > 0.0) {
