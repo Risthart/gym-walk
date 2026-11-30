@@ -66,7 +66,6 @@
 <rect x="58.0" y="874.4" width="38.2" height="40.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="58.0" y="833.9" width="38.2" height="40.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="58.0" y="793.4" width="38.2" height="40.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
-<rect x="130.0" y="874.4" width="38.2" height="40.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="179.1" y="885.6" width="27.0" height="18.0" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="179.1" y="843.4" width="22.5" height="22.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="254.7" y="640.9" width="22.5" height="162.0" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
@@ -106,7 +105,7 @@
 <path d="M179.1 702.5 L210.6 702.5 A31.5 31.5 0 0 0 179.1 671.0" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M683.5 514.9 L724.0 514.9 A40.5 40.5 0 0 0 683.5 474.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M847.3 544.5 L847.3 585.1 A40.5 40.5 0 0 0 887.8 544.5" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
-<path d="M910.3 762.4 L946.3 762.4 A36.0 36.0 0 0 0 910.3 726.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
+<path d="M910.3 762.4 L874.3 762.4 A36.0 36.0 0 0 1 910.3 726.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M905.8 631.9 L874.3 631.9 A31.5 31.5 0 0 1 905.8 600.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M847.3 802.9 L847.3 838.9 A36.0 36.0 0 0 0 883.3 802.9" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
 <path d="M926.5 852.4 L926.5 883.9 A31.5 31.5 0 0 0 958.0 852.4" fill="none" stroke="#2C2C2A" stroke-width="1.1"/>
@@ -125,7 +124,7 @@
 <text x="285.2" y="846.6" font-size="11" font-weight="400" fill="#72243E" text-anchor="middle">21,2 м²</text>
 <text x="219.6" y="898.1" font-size="11" font-weight="400" fill="#72243E" text-anchor="middle">WC</text>
 <text x="132.2" y="826.9" font-size="12" font-weight="600" fill="#72243E" text-anchor="middle">Душевая Ж</text>
-<text x="132.2" y="839.9" font-size="11" font-weight="400" fill="#72243E" text-anchor="middle">4 душа</text>
+<text x="132.2" y="839.9" font-size="11" font-weight="400" fill="#72243E" text-anchor="middle">3 душа</text>
 <text x="132.2" y="710.1" font-size="12" font-weight="600" fill="#633806" text-anchor="middle">Сауна Ж</text>
 <text x="132.2" y="723.1" font-size="11" font-weight="400" fill="#633806" text-anchor="middle">6,7 м²</text>
 <text x="132.2" y="736.1" font-size="11" font-weight="400" fill="#633806" text-anchor="middle">5–6 мест</text>
@@ -216,7 +215,7 @@
 <text x="62.0" y="1152.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Кабина WC Ж в углу раздевалки</text>
 <circle cx="48" cy="1168.0" r="8" fill="#7F77DD"/>
 <text x="48.0" y="1172.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">8</text>
-<text x="62.0" y="1172.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Комната 1 — душевая Ж на 4 душа</text>
+<text x="62.0" y="1172.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Комната 1 — душевая Ж на 3 душа</text>
 <circle cx="48" cy="1188.0" r="8" fill="#7F77DD"/>
 <text x="48.0" y="1192.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">9</text>
 <text x="62.0" y="1192.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Комната 2 — сауна Ж: обшивка, полки, печь</text>

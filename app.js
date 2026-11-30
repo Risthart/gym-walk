@@ -132,9 +132,11 @@ function makeMaterial(name, p, fallback) {
   const col = srgb(p.color);
   if (p.transmission > 0.5) {                              // glass: cheap transparency instead of refraction
     const frosted = p.rough > 0.2;
+    if (frosted)                                            // matte glass (men's lockers, door leaves): not see-through
+      return new THREE.MeshStandardMaterial({ color: col, roughness: 0.6, metalness: 0, transparent: true, opacity: 0.96, side: THREE.DoubleSide });
     return new THREE.MeshStandardMaterial({
       color: col, roughness: p.rough, metalness: 0, transparent: true, depthWrite: false,
-      opacity: name.startsWith('Bronze') ? 0.55 : frosted ? 0.7 : 0.12, side: THREE.DoubleSide,
+      opacity: name.startsWith('Bronze') ? 0.55 : 0.12, side: THREE.DoubleSide,
     });
   }
   const m = new THREE.MeshStandardMaterial({ color: col, roughness: p.rough, metalness: p.metal });
