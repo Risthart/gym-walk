@@ -98,7 +98,7 @@
 <rect x="683.5" y="539.2" width="81.0" height="18.0" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="305.5" y="599.0" width="63.0" height="27.0" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="246.1" y="528.4" width="18.0" height="79.7" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
-<rect x="377.5" y="787.1" width="27.0" height="76.5" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
+<rect x="377.5" y="791.6" width="27.0" height="54.0" fill="#ffffff" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="377.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="413.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
 <rect x="449.5" y="648.5" width="9.0" height="27.0" fill="#2C2C2A" stroke="#5F5E5A" stroke-width="0.6"/>
@@ -209,7 +209,7 @@
 <text x="62.0" y="1032.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Прорезать вход 130 × 220 см (двустворчатая дверь 2 × 60)</text>
 <circle cx="48" cy="1048.0" r="8" fill="#1D9E75"/>
 <text x="48.0" y="1052.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
-<text x="62.0" y="1052.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Ресепшн в нише между колоннами: администратор в нише, стойка 1,7 м перед ним, выход из ниши 70 см со стороны турникетов (коридор у стойки 1,8 м)</text>
+<text x="62.0" y="1052.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Ресепшн в нише между колоннами: администратор в нише, стойка 1,2 м перед ним, выход из ниши 80 см со стороны турникетов (коридор у стойки 1,8 м)</text>
 <circle cx="48" cy="1068.0" r="8" fill="#1D9E75"/>
 <text x="48.0" y="1072.0" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
 <text x="62.0" y="1072.0" font-size="12" font-weight="400" fill="#2C2C2A" text-anchor="start">Турникеты ×3 в коридоре, вровень с концом стекла (стены с обеих сторон, ограждение не нужно)</text>
